@@ -1,0 +1,182 @@
+80	./.git/hooks
+4	./.git/info
+0	./.git/objects/pack
+0	./.git/objects/info
+0	./.git/objects
+0	./.git/refs/heads
+0	./.git/refs/tags
+0	./.git/refs
+96	./.git
+100	.
+Filesystem       1K-blocks    Used Available Use% Mounted on
+devtmpfs              4096       0      4096   0% /dev
+tmpfs               469416       0    469416   0% /dev/shm
+tmpfs               187768     432    187336   1% /run
+/dev/nvme0n1p1     8310764 2023596   6287168  25% /
+tmpfs               469420       0    469420   0% /tmp
+/dev/nvme0n1p128     10202    1318      8884  13% /boot/efi
+tmpfs                93880       0     93880   0% /run/user/1000
+PING localhost (127.0.0.1) 56(84) bytes of data.
+64 bytes from localhost (127.0.0.1): icmp_seq=1 ttl=127 time=0.016 ms
+64 bytes from localhost (127.0.0.1): icmp_seq=2 ttl=127 time=0.028 ms
+64 bytes from localhost (127.0.0.1): icmp_seq=3 ttl=127 time=0.029 ms
+64 bytes from localhost (127.0.0.1): icmp_seq=4 ttl=127 time=0.027 ms
+64 bytes from localhost (127.0.0.1): icmp_seq=5 ttl=127 time=0.028 ms
+
+--- localhost ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4154ms
+rtt min/avg/max/mdev = 0.016/0.025/0.029/0.004 ms
+programs
+docs
+important stuff
+UNAME(1)                                                                                       User Commands                                                                                       UNAME(1)
+
+NAME
+       uname - print system information
+
+SYNOPSIS
+       uname [OPTION]...
+
+DESCRIPTION
+       Print certain system information.  With no OPTION, same as -s.
+
+       -a, --all
+              print all information, in the following order, except omit -p and -i if unknown:
+
+       -s, --kernel-name
+              print the kernel name
+
+       -n, --nodename
+              print the network node hostname
+
+       -r, --kernel-release
+              print the kernel release
+
+       -v, --kernel-version
+              print the kernel version
+
+       -m, --machine
+              print the machine hardware name
+
+       -p, --processor
+              print the processor type (non-portable)
+
+       -i, --hardware-platform
+              print the hardware platform (non-portable)
+
+       -o, --operating-system
+              print the operating system
+
+       --help display this help and exit
+
+       --version
+              output version information and exit
+
+AUTHOR
+       Written by David MacKenzie.
+
+REPORTING BUGS
+       GNU coreutils online help: <https://www.gnu.org/software/coreutils/>
+       Report any translation bugs to <https://translationproject.org/team/>
+
+COPYRIGHT
+       Copyright © 2020 Free Software Foundation, Inc.  License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>.
+       This is free software: you are free to change and redistribute it.  There is NO WARRANTY, to the extent permitted by law.
+
+SEE ALSO
+       arch(1), uname(2)
+
+       Full documentation <https://www.gnu.org/software/coreutils/uname>
+       or available locally via: info '(coreutils) uname invocation'
+
+GNU coreutils 8.32                                                                             September 2025                                                                                      UNAME(1)
+ens5: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 9001
+        inet 172.31.47.58  netmask 255.255.240.0  broadcast 172.31.47.255
+        inet6 fe80::8f0:49ff:fed5:5311  prefixlen 64  scopeid 0x20<link>
+        ether 0a:f0:49:d5:53:11  txqueuelen 1000  (Ethernet)
+        RX packets 121423  bytes 193733855 (184.7 MiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 70264  bytes 8221868 (7.8 MiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 134  bytes 11268 (11.0 KiB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 134  bytes 11268 (11.0 KiB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+[?1h=[?25l[H[2J(B[mtop - 23:52:34 up 1 day,  6:19,  1 user,  load average: 0.00, 0.00, 0.00(B[m[39;49m(B[m[39;49m[K
+Tasks:(B[m[39;49m[1m  98 (B[m[39;49mtotal,(B[m[39;49m[1m   1 (B[m[39;49mrunning,(B[m[39;49m[1m  97 (B[m[39;49msleeping,(B[m[39;49m[1m   0 (B[m[39;49mstopped,(B[m[39;49m[1m   0 (B[m[39;49mzombie(B[m[39;49m(B[m[39;49m[K
+%Cpu(s):(B[m[39;49m[1m  0.0 (B[m[39;49mus,(B[m[39;49m[1m  0.0 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m100.0 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m[39;49m[K
+MiB Mem :(B[m[39;49m[1m    916.8 (B[m[39;49mtotal,(B[m[39;49m[1m    113.8 (B[m[39;49mfree,(B[m[39;49m[1m    183.1 (B[m[39;49mused,(B[m[39;49m[1m    619.9 (B[m[39;49mbuff/cache(B[m[39;49m(B[m[39;49m[K
+MiB Swap:(B[m[39;49m[1m      0.0 (B[m[39;49mtotal,(B[m[39;49m[1m      0.0 (B[m[39;49mfree,(B[m[39;49m[1m      0.0 (B[m[39;49mused.(B[m[39;49m[1m    593.2 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
+[K
+[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                                                                   (B[m[39;49m[K
+(B[m      1 root      20   0  172396  17352  10792 S   0.0   1.8   0:05.81 systemd                                                                                                                                   (B[m[39;49m[K
+(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.03 kthreadd                                                                                                                                  (B[m[39;49m[K
+(B[m      3 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_gp                                                                                                                                    (B[m[39;49m[K
+(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 rcu_par_gp                                                                                                                                (B[m[39;49m[K
+(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 slub_flushwq                                                                                                                              (B[m[39;49m[K
+(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 netns                                                                                                                                     (B[m[39;49m[K
+(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/0:0H-events_highpri                                                                                                               (B[m[39;49m[K
+(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mm_percpu_wq                                                                                                                              (B[m[39;49m[K
+(B[m     11 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_kthread                                                                                                                         (B[m[39;49m[K
+(B[m     12 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_rude_kthread                                                                                                                    (B[m[39;49m[K
+(B[m     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tasks_trace_kthread                                                                                                                   (B[m[39;49m[K
+(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.66 ksoftirqd/0                                                                                                                               (B[m[39;49m[K
+(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:01.59 rcu_preempt                                                                                                                               (B[m[39;49m[K
+(B[m     16 root      rt   0       0      0      0 S   0.0   0.0   0:00.42 migration/0                                                                                                                               (B[m[39;49m[K
+(B[m     18 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                                                                   (B[m[39;49m[K
+(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                                                                   (B[m[39;49m[K
+(B[m     20 root      rt   0       0      0      0 S   0.0   0.0   0:00.44 migration/1                                                                                                                               (B[m[39;49m[K
+(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.65 ksoftirqd/1                                                                                                                               (B[m[39;49m[K
+(B[m     23 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-events_highpri                                                                                                               (B[m[39;49m[K
+(B[m     26 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmpfs                                                                                                                                 (B[m[39;49m[K
+(B[m     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 inet_frag_wq                                                                                                                              (B[m[39;49m[K
+(B[m     28 root      20   0       0      0      0 S   0.0   0.0   0:00.16 kauditd                                                                                                                                   (B[m[39;49m[K
+(B[m     29 root      20   0       0      0      0 S   0.0   0.0   0:00.02 khungtaskd                                                                                                                                (B[m[39;49m[K
+(B[m     30 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_reaper                                                                                                                                (B[m[39;49m[K
+(B[m     32 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 writeback                                                                                                                                 (B[m[39;49m[K
+(B[m     33 root      20   0       0      0      0 S   0.0   0.0   0:02.83 kcompactd0                                                                                                                                (B[m[39;49m[K
+(B[m     34 root      39  19       0      0      0 S   0.0   0.0   0:00.00 khugepaged                                                                                                                                (B[m[39;49m[K
+(B[m     35 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 cryptd                                                                                                                                    (B[m[39;49m[K
+(B[m     36 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kintegrityd                                                                                                                               (B[m[39;49m[K
+(B[m     37 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kblockd                                                                                                                                   (B[m[39;49m[K
+(B[m     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 blkcg_punt_bio                                                                                                                            (B[m[39;49m[K
+(B[m     40 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 tpm_dev_wq                                                                                                                                (B[m[39;49m[K
+(B[m     41 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 md                                                                                                                                        (B[m[39;49m[K
+(B[m     42 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 edac-poller                                                                                                                               (B[m[39;49m[K
+(B[m     43 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 watchdogd                                                                                                                                 (B[m[39;49m[K
+(B[m     44 root       0 -20       0      0      0 I   0.0   0.0   0:00.22 kworker/0:1H-xfs-log/nvme0n1p1                                                                                                            (B[m[39;49m[K
+(B[m     67 root      20   0       0      0      0 S   0.0   0.0   0:00.05 kswapd0                                                                                                                                   (B[m[39;49m[K
+(B[m     70 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 xfsalloc                                                                                                                                  (B[m[39;49m[K
+(B[m     72 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 xfs_mru_cache                                                                                                                             (B[m[39;49m[K
+(B[m     75 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kthrotld                                                                                                                                  (B[m[39;49m[K
+(B[m    122 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-wq                                                                                                                                   (B[m[39;49m[K
+(B[m    124 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-reset-wq                                                                                                                             (B[m[39;49m[K
+(B[m    126 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 nvme-delete-wq                                                                                                                            (B[m[39;49m[K
+(B[m    152 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 mld                                                                                                                                       (B[m[39;49m[K[?1l>[52;1H
+[?12l[?25h[K80	./.git/hooks
+4	./.git/info
+0	./.git/objects/pack
+0	./.git/objects/info
+0	./.git/objects
+0	./.git/refs/heads
+0	./.git/refs/tags
+0	./.git/refs
+96	./.git
+100	.
+total 16
+drwxr-xr-x. 3 ec2-user ec2-user    34 Jan 28 23:50 .
+drwxr-xr-x. 5 ec2-user ec2-user   166 Jan 27 18:07 ..
+drwxr-xr-x. 6 ec2-user ec2-user   103 Jan 27 18:06 .git
+-rw-r--r--. 1 ec2-user ec2-user 16033 Jan 28 23:53 logs.txt
+    PID TTY          TIME CMD
+  76448 pts/0    00:00:00 bash
+  77088 pts/0    00:00:00 ps
+               total        used        free      shared  buff/cache   available
+Mem:          938836      189328      114524         436      634984      605592
+Swap:              0           0           0
